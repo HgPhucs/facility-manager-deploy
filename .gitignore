@@ -1,0 +1,33 @@
+# Node (sql-sync-server/node_modules duoc track theo yeu cau team)
+frontend/node_modules/
+node_modules/
+!sql-sync-server/node_modules/
+!sql-sync-server/node_modules/**
+
+# Build output
+frontend/dist/
+
+# Java build
+backend/target/
+
+# IDE / OS
+.idea/
+.vscode/
+.settings/
+*.iml
+Thumbs.db
+Desktop.ini
+
+# Env / secrets
+.env
+*.local
+
+# Temp
+tmp-room.json
+.env
+target/
+node_modules/
+.idea/
+.vscode/
+*.log
+.DS_Store
